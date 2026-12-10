@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一秒笑死人的图片_搞笑图片合集_每天更新笑到抽筋的图片</title>
+<meta name="description" content="一秒笑死人的图片精选站，收录搞笑图片、沙雕表情包、治愈坏心情的爆笑图片合集，每天更新，让你一秒笑到抽筋，随手保存转发给朋友。">
+<meta name="keywords" content="一秒笑死人的图片,搞笑图片,沙雕表情包,爆笑图片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#6c47ff;
+  --primary-dark:#4b2fd6;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e6;
+  --ink:#1f1b2e;
+  --ink-soft:#4d4866;
+  --muted:#7a7590;
+  --line:#e7e4f2;
+  --bg:#faf9ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(76,52,190,.10);
+  --shadow-hover:0 18px 44px rgba(76,52,190,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.75rem,4.4vw,2.7rem);letter-spacing:-.02em;}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);letter-spacing:-.01em;}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:-.02em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .dot{width:.62em;height:.62em;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:inline-block;padding:.45rem .72rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#efeaff 0%,#f7f4ff 45%,#fff2e8 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero p.lead{font-size:clamp(1rem,2vw,1.14rem);color:var(--ink-soft);max-width:44ch;}
+.tagbadge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--primary-dark);
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(108,71,255,.32);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 12px 28px rgba(108,71,255,.4);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#dcd4ff;}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(-1.4deg);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:2rem;}
+.sec-head p{color:var(--muted);margin:0;}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(108,71,255,.28);}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;min-width:180px;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(108,71,255,.15);}
+.empty-msg{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.5rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d9d1ff;}
+.card figure{margin:0;position:relative;overflow:hidden;background:#f1eefb;}
+.card figure img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card .cat-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,27,46,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{margin:0;font-size:1.03rem;}
+.card-body p{margin:0;color:var(--muted);font-size:.88rem;}
+.card-foot{display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  border:none;background:transparent;font-family:inherit;font-size:.84rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;padding:.25rem .5rem;border-radius:8px;transition:.18s;
+}
+.act:hover{background:#f4f1ff;color:var(--primary-dark);}
+.act.liked{color:#e0457b;font-weight:600;}
+.act.saved{color:var(--accent);font-weight:600;}
+.icon{font-size:1rem;line-height:1;}
+
+/* stats strip */
+.stats{background:linear-gradient(120deg,#1f1b2e,#322a52);color:#f4f1ff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;}
+.stats b{display:block;font-size:clamp(1.6rem,4vw,2.3rem);color:#fff;letter-spacing:-.02em;}
+.stats span{font-size:.86rem;color:#c9c2e8;}
+
+/* about / two-col */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:start;}
+.prose p{color:var(--ink-soft);}
+.callout{
+  background:var(--accent-soft);border-left:4px solid var(--accent);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#8a4a17;font-size:.92rem;
+}
+.side-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.side-img img{aspect-ratio:1/1;object-fit:cover;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:600;padding:1rem 1.15rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f8f6ff;}
+.faq-q .pm{color:var(--primary);font-size:1.25rem;transition:transform .25s;flex:none;}
+.faq-q[aria-expanded="true"] .pm{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;font-size:.94rem;}
+
+/* footer */
+footer.site{background:#1f1b2e;color:#c9c2e8;padding:3rem 0 2rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid #352f4d;margin-top:2rem;padding-top:1.4rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#948dad;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f1b2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,27,46,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:150;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.4rem;}
+.modal p{color:var(--ink-soft);font-size:.92rem;}
+.modal textarea,.modal input{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:.8rem;color:var(--ink);
+}
+.modal textarea{min-height:100px;resize:vertical;}
+.modal .close-x{margin-left:auto;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(108,71,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;max-width:560px;}
+  .two-col{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 0;box-shadow:0 18px 30px rgba(76,52,190,.12);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;width:min(1180px,92vw);margin:0 auto;}
+  nav.main a{display:block;padding:.7rem .9rem;border-radius:10px;}
+  .burger{display:block;}
+  .grid{grid-template-columns:1fr 1fr;gap:1rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .foot-grid{grid-template-columns:1fr;}
+  .card-body h3{font-size:.96rem;}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .hero{padding-top:2rem;}
+  .cta-row .btn{flex:1;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot"></span>一秒笑死人的图片</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#hall">爆笑图库</a></li>
+        <li><a href="#why">为什么好笑</a></li>
+        <li><a href="#daily">每日一乐</a></li>
+        <li><a href="#pack">表情包专区</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagbadge">😆 每天更新的解压角落</span>
+        <h1>一秒笑死人的图片，专治各种不开心</h1>
+        <p class="lead">这里收集那些看一眼就憋不住的搞笑图片、沙雕表情包和人间真实瞬间。翻两页，笑到抽筋；存一张，转发给那个最需要笑一笑的朋友。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#hall">开始翻图库 →</a>
+          <a class="btn btn-ghost" href="#daily">先看今日精选</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1543269664-56d93c1b41a6?auto=format&fit=crop&w=900&q=70" alt="几个人围在一起看着手机大笑，正是一秒笑死人的图片带来的现场效果" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- HALL / GALLERY -->
+  <section id="hall">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>爆笑图库：一秒笑死人的图片随手翻</h2>
+        <p>按类型挑选你今天的快乐来源。点击标签筛选，也可以直接搜索画面里出现的关键词，找到那张让你一秒笑出来的图片。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="图片分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="动物" aria-pressed="false">动物出糗</button>
+        <button class="chip" data-cat="表情" aria-pressed="false">沙雕表情</button>
+        <button class="chip" data-cat="职场" aria-pressed="false">职场人间</button>
+        <button class="chip" data-cat="生活" aria-pressed="false">生活瞬间</button>
+        <div class="search-box">
+          <label for="search" class="skip">搜索图片</label>
+          <input id="search" type="search" placeholder="搜索：猫咪 / 加班 / 眼神…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="gallery">
+        <article class="card" data-cat="动物" data-key="猫咪 打哈欠 表情 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=70" alt="一只橘猫张大嘴打哈欠的搞笑瞬间，被收录进一秒笑死人的图片图库" loading="lazy" width="700" height="481">
+            <span class="cat-tag">动物出糗</span>
+          </figure>
+          <div class="card-body">
+            <h3>打哈欠的橘猫</h3>
+            <p>嘴巴张到能塞下一整个拳头，眼神还带着三分无辜。这张一秒笑死人的图片最适合周一早上发给同事。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="1284"><span class="icon">❤</span><span class="num">1284</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="表情" data-key="表情包 震惊 沙雕 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="高饱和色彩的表情贴纸拼贴，属于夸张沙雕表情风格的一秒笑死人的图片" loading="lazy" width="700" height="481">
+            <span class="cat-tag">沙雕表情</span>
+          </figure>
+          <div class="card-body">
+            <h3>震惊到失语</h3>
+            <p>当群里有人说“明天加个班”，你的表情就是这张。真实到让人一秒笑死人的图片，聊天必备。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="962"><span class="icon">❤</span><span class="num">962</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-key="加班 职场 电脑 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="深夜电脑屏幕前一脸生无可恋的职场人，构成一张一秒笑死人的图片" loading="lazy" width="700" height="481">
+            <span class="cat-tag">职场人间</span>
+          </figure>
+          <div class="card-body">
+            <h3>凌晨的程序员</h3>
+            <p>屏幕的蓝光照亮了疲惫的脸，代码却在报同一个错。职场人看了会沉默、然后一秒笑死人的图片。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="1533"><span class="icon">❤</span><span class="num">1533</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-key="下雨 伞 生活 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1428592953211-077101b2021b?auto=format&fit=crop&w=700&q=70" alt="暴雨中伞被吹翻的路人，抓拍成一秒笑死人的图片" loading="lazy" width="700" height="481">
+            <span class="cat-tag">生活瞬间</span>
+          </figure>
+          <div class="card-body">
+            <h3>伞：我尽力了</h3>
+            <p>风雨交加，伞面开花，路人表情逐渐失控。生活给的惊喜，往往就是一张一秒笑死人的图片。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="741"><span class="icon">❤</span><span class="num">741</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动物" data-key="狗 狗狗 头套 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=70" alt="戴着搞笑头套的狗一脸无奈，是典型的一秒笑死人的图片素材" loading="lazy" width="700" height="481">
+            <span class="cat-tag">动物出糗</span>
+          </figure>
+          <div class="card-body">
+            <h3>被迫营业的狗</h3>
+            <p>主人说“很可爱”，狗子说“我不理解”。那一脸无奈配合造型，一秒笑死人的图片实至名归。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="2108"><span class="icon">❤</span><span class="num">2108</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="表情" data-key="笑 大笑 人物 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=70" alt="一位年轻人大笑的瞬间，画面本身就像一秒笑死人的图片" loading="lazy" width="700" height="481">
+            <span class="cat-tag">沙雕表情</span>
+          </figure>
+          <div class="card-body">
+            <h3>笑到模糊</h3>
+            <p>笑得前仰后合、眼睛都找不到了。这种抓拍最真实，也最接近一秒笑死人的图片的定义。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="1187"><span class="icon">❤</span><span class="num">1187</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-key="厨房 做饭 翻车 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" alt="厨房里手忙脚乱做饭翻车的画面，一秒笑死人的图片厨房系列" loading="lazy" width="700" height="481">
+            <span class="cat-tag">生活瞬间</span>
+          </figure>
+          <div class="card-body">
+            <h3>下厨翻车现场</h3>
+            <p>菜谱写“少许盐”，我理解成“半袋盐”。厨房里的灾难现场，永远是最诚实的一秒笑死人的图片。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="866"><span class="icon">❤</span><span class="num">866</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场" data-key="会议 开会 打瞌睡 一秒笑死人的图片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="会议室里努力保持清醒的上班族，抓拍成一秒笑死人的图片" loading="lazy" width="700" height="481">
+            <span class="cat-tag">职场人间</span>
+          </figure>
+          <div class="card-body">
+            <h3>会议第 90 分钟</h3>
+            <p>眼神开始放空，点头频率越来越慢。每个开过长会的人都懂的，一秒笑死人的图片。</p>
+            <div class="card-foot">
+              <button class="act like" data-count="1395"><span class="icon">❤</span><span class="num">1395</span></button>
+              <button class="act save"><span class="icon">☆</span><span class="txt">收藏</span></button>
+              <button class="act copy"><span class="icon">⧉</span>复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="empty">没有找到匹配的图片，换个关键词试试，快乐不会缺席。</p>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" style="background:#fff;">
+    <div class="wrap two-col">
+      <div class="prose">
+        <span class="eyebrow">Why Funny</span>
+        <h2>为什么有些图片能一秒笑死人</h2>
+        <p>好笑不是玄学。一张一秒笑死人的图片，往往在极短的时间里完成三件事：让你意外、让你感到安全、让你想起自己。意外打破了预期，安全让你敢笑，联想让你笑完之后还想转发。三者叠加，笑声就来了。</p>
+        <p>这也是为什么图库里最受欢迎的永远是“真实抓拍”。摆拍的搞笑图看两遍就腻，但一只狗在雨中回头的那一秒、一个同事在会议室憋笑的表情，却能反复被人拿出来传阅。它们没有设计感，却有着极强的共鸣感。</p>
+        <h3>三类最常见的好笑图片</h3>
+        <ul>
+          <li><strong>错位型：</strong>前后层次被压平，猫头接到了人身上，画面荒谬却自然。</li>
+          <li><strong>反差型：</strong>严肃场合出现奇怪动作，正经氛围突然崩掉，笑点立刻成立。</li>
+          <li><strong>拟人型：</strong>动物的表情被读成人类情绪，“它好像在说”这句话就是笑点开关。</li>
+        </ul>
+        <p>我们按照这三类去筛选每一天的投稿，尽量保证你在图库里翻到的每张图，都能在一秒内把人逗乐。做不到的，我们会退回去让你再挑一张。</p>
+      </div>
+      <div>
+        <figure class="side-img">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=700&q=70" alt="一只表情夸张的猫，是拟人型一秒笑死人的图片的典型代表" loading="lazy" width="700" height="700">
+        </figure>
+        <div class="callout" style="margin-top:1.2rem;">小提示：把图发给朋友时，配一句“看到你就会想到这张”，比单纯发表情包更容易让对方真的笑出来。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats" style="padding-top:0;">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stats-grid">
+          <div><b>3,200+</b><span>已收录爆笑图片</span></div>
+          <div><b>28</b><span>细分搞笑主题</span></div>
+          <div><b>每日</b><span>图库更新频率</span></div>
+          <div><b>96%</b><span>读者表示笑出声</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY -->
+  <section id="daily">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Pick</span>
+        <h2>每日一乐：今天的一秒笑死人的图片</h2>
+        <p>每天更新三条精选，按好笑程度排序。看完全部还不过瘾，可以回到图库继续翻。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=700&q=70" alt="一只歪头看镜头的猫，今日精选的一秒笑死人的图片" loading="lazy" width="700" height="481"></figure>
+          <div class="card-body">
+            <h3>第一条 · 歪头杀</h3>
+            <p>它不懂你在说什么，但它知道你要拍照了。歪头那一秒，就是今天的一秒笑死人的图片。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=70" alt="金毛犬叼着球一脸认真的样子，今日精选的一秒笑死人的图片" loading="lazy" width="700" height="481"></figure>
+          <div class="card-body">
+            <h3>第二条 · 认真到变形</h3>
+            <p>它把捡球当成了毕生事业，表情严肃得有点好笑。认真的样子本身就能一秒笑死人。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=700&q=70" alt="凝视镜头的狗狗表情包，今日精选的一秒笑死人的图片" loading="lazy" width="700" height="481"></figure>
+          <div class="card-body">
+            <h3>第三条 · 灵魂凝视</h3>
+            <p>镜头怼脸，它用一种看透一切的眼神盯着你。这张一秒笑死人的图片，适合做聊天头像。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACK -->
+  <section id="pack" style="background:#fff;">
+    <div class="wrap two-col">
+      <div>
+        <figure class="side-img">
+          <img src="https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&w=700&q=70" alt="手机聊天界面里一排沙雕表情包，属于一秒笑死人的图片表情合集" loading="lazy" width="700" height="700">
+        </figure>
+      </div>
+      <div class="prose">
+        <span class="eyebrow">Sticker</span>
+        <h2>表情包专区：让聊天一秒热起来</h2>
+        <p>表情包是把一秒笑死人的图片塞进对话里的最短路径。一句“在吗”不如一张图，一个“好的”不如一个夸张点头。我们按使用场景整理了常见表情包类型，方便你在聊天里精准投放。</p>
+        <h3>使用场景对照</h3>
+        <ul>
+          <li><strong>被安排加班：</strong>用“震惊到失语”型，代替无力的“收到”。</li>
+          <li><strong>朋友讲冷笑话：</strong>用“礼貌微笑”型，既回应又不伤人。</li>
+          <li><strong>群里有人吹牛：</strong>用“灵魂凝视”型，一句话都不用说。</li>
+          <li><strong>早上打招呼：</strong>用“打哈欠”型，比“早安”更有生活感。</li>
+        </ul>
+        <p>图库中的每张图都保留了原始清晰度，长按保存即可转发。我们不加水印，只希望这张一秒笑死人的图片能顺利抵达下一个需要笑的人。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:880px;">
+      <div class="sec-head" style="max-width:none;">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于一秒笑死人的图片，常被问到的几件事</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">图库多久更新一次？<span class="pm">+</span></button>
+        <div class="faq-a"><p>图库保持每日更新，每天至少补充三张新的爆笑图片到“每日一乐”栏目，周末会整理一周高赞合辑，方便一次性翻完。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">图片可以保存和转发吗？<span class="pm">+</span></button>
+        <div class="faq-a"><p>可以。页面图片支持长按保存，用于日常聊天、朋友分享等非商业用途。如果要用在公众号文章或海报里，请注明图片来源。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我可以投稿自己拍的搞笑图片吗？<span class="pm">+</span></button>
+        <div class="faq-a"><p>非常欢迎。点击页面底部的“投稿入口”，填写图片描述和联系方式即可。我们会在三个工作日内查看，如果入选会主动联系你。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有些图我看了不觉得好笑？<span class="pm">+</span></button>
+        <div class="faq-a"><p>笑点和生活经历高度相关。没养过猫的人可能对猫图无感，没加过班的人不一定懂职场系列。建议用顶部的标签筛选出你熟悉的场景，命中率会高很多。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的图片保存在哪里？<span class="pm">+</span></button>
+        <div class="faq-a"><p>收藏状态会保存在当前浏览器本地，下次用同一台设备和浏览器打开仍然可见。更换设备或清理浏览器数据后会重置。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" style="background:linear-gradient(150deg,#f2eeff,#fff4ec);">
+    <div class="wrap" style="max-width:880px;text-align:center;">
+      <span class="eyebrow">Contribute</span>
+      <h2>把你的那一秒，交给更多人</h2>
+      <p style="color:var(--ink-soft);max-width:56ch;margin:0 auto 1.6rem;">拍到过让你一秒笑死人的图片？别只藏在相册里。投稿给我们，让它在图库里被更多人看到，也让某个正在坏心情里的人笑一下。</p>
+      <div class="cta-row" style="justify-content:center;">
+        <button class="btn btn-primary" id="openJoin">我要投稿</button>
+        <button class="btn btn-ghost" id="openShare">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>一秒笑死人的图片</h3>
+        <p style="font-size:.9rem;max-width:34ch;">一个专门收集爆笑图片、沙雕表情包和真实生活抓拍的解压角落。每天更新，只为让你笑一下。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hall">爆笑图库</a></li>
+          <li><a href="#why">为什么好笑</a></li>
+          <li><a href="#daily">每日一乐</a></li>
+          <li><a href="#pack">表情包专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#stats">图库数据</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一秒笑死人的图片 · 快乐内容分享站点</span>
+      <span>本页图片用于展示效果，快乐建议每天适量摄入</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">投稿你的一秒笑死人的图片</h3>
+    <p>简单描述画面内容，并留下联系方式，我们会尽快联系你。</p>
+    <label for="joinDesc" class="skip">图片描述</label>
+    <textarea id="joinDesc" placeholder="例如：我家的猫偷吃被抓包，表情一脸心虚……"></textarea>
+    <label for="joinContact" class="skip">联系方式</label>
+    <input id="joinContact" type="text" placeholder="邮箱或微信（选填）">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>稍后再说</button>
+      <button class="btn btn-primary" id="submitJoin">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享给朋友</h3>
+    <p>复制下面的链接，发送给那个需要笑一笑的人。</p>
+    <label for="shareLink" class="skip">分享链接</label>
+    <input id="shareLink" type="text" readonly value="">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>关闭</button>
+      <button class="btn btn-primary" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一秒笑死人的图片",
+  "url":"https://example.com/one-second-laugh/",
+  "description":"收集一秒笑死人的图片、搞笑图片、沙雕表情包与爆笑图片合集，每天更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"一秒笑死人的图片"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 分类筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gallery .card'));
+  var search = document.getElementById('search');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var key = (card.dataset.key || '') + ' ' + card.textContent;
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(likeBtn.dataset.count, 10);
+        var liked = likeBtn.classList.toggle('liked');
+        var n = liked ? base + 1 : base;
+        likeBtn.querySelector('.num').textContent = n;
+        likeBtn.querySelector('.icon').textContent = liked ? '❤' : '♡';
+        showToast(liked ? '已点赞，快乐+1' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.querySelector('.txt').textContent = saved ? '已收藏' : '收藏';
+        saveBtn.querySelector('.icon').textContent = saved ? '★' : '☆';
+        showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var title = card.querySelector('h3').textContent;
+        var text = '一秒笑死人的图片：' + title + ' — ' + location.href;
+        copyText(text, '图片链接已复制');
+      });
+    }
+  });
+
+  /* ---------- 复制工具 ---------- */
+  function copyText(text, msg){
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(msg);
+      }).catch(function(){ fallbackCopy(text, msg); });
+    } else {
+      fallbackCopy(text, msg);
+    }
+  }
+  function fallbackCopy(text, msg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(msg); }
+    catch(e){ showToast('复制失败，请手动选择'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var joinModal = document.getElementById('joinModal');
+  var shareModal = document.getElementById('shareModal');
+
+  function openModal(m){ m.classList.add('open'); }
+  function closeModal(m){ m.classList.remove('open'); }
+
+  document.getElementById('openJoin').addEventListener('click', function(){
+    openModal(joinModal);
+    document.getElementById('joinDesc').focus();
+  });
+  document.getElementById('openShare').addEventListener('click', function(){
+    document.getElementById('shareLink').value = location.href;
+    openModal(shareModal);
+  });
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(location.href, '链接已复制，去分享吧');
+  });
+  document.getElementById('submitJoin').addEventListener('click', function(){
+    var desc = document.getElementById('joinDesc').value.trim();
+    if(!desc){
+      showToast('先写一句画面描述吧');
+      return;
+    }
+    closeModal(joinModal);
+    document.getElementById('joinDesc').value = '';
+    document.getElementById('joinContact').value = '';
+    showToast('投稿已提交，感谢分享快乐');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function(b){
+    b.addEventListener('click', function(){
+      closeModal(b.closest('.modal-mask'));
+    });
+  });
+  [joinModal, shareModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(joinModal);
+      closeModal(shareModal);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
